@@ -1,5 +1,10 @@
 > **Agent Codex | 2026-11-17T21:20:04+08:00 (Asia/Shanghai).** VisPa and ReMAP software milestones are consolidated in the [VisPa project note](https://github.com/bylaikaby/VisPa/blob/main/docs/project_note.md). This journal continues to hold the Projectome research record and historical software entries.
 
+## 2026-12-04 | Legacy VisualToolkit archive
+
+- work_agent: Codex. recorded_at: 2026-12-04T17:32:40+08:00 (Asia/Shanghai). event_at: 2026-12-04T17:18:56+08:00 (archive verification).
+- Archived 550 historical VisualToolkit files with their original run layout, documentation, tables and QC figures. The legacy output directory remains available for new runs. Verified the original and archived inventories and rechecked hashes for 17 records and cited figures. The detailed path and integrity records are retained in the laboratory archive.
+
 ## 2026-10-15 | Agent Cursor | Progress workbook embeds multi-level projection strength
 
 **Agent: Cursor | Date: 2026-10-15 (Asia/Shanghai)**
